@@ -68,7 +68,7 @@ pip install customtkinter psutil pyzipper pillow pypdf msoffcrypto-tool
 Run the application:
 
 ```bash
-python main.py
+python app.py
 ```
 
 ## Usage
